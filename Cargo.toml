@@ -1,7 +1,12 @@
 [package]
 name = "muonts-stats"
+description = "an implementation of simple common statistical forecasting algorithms"
 version = "0.1.0"
 edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/clsdaniel/muonts-stats/"
+keywords = ["statistical", "forecasting", "science"]
+categories = ["science"]
 
 [dependencies]
 approx = "0.5.1"
